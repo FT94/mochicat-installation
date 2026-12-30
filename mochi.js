@@ -21,6 +21,7 @@ button:focus-visible{outline:3px solid #ff8a1f;outline-offset:1px}
 .o{display:flex;gap:2px}
 .c{padding:0;width:32px;min-height:40px;display:grid;place-items:center}.c i{width:18px;height:18px;border-radius:50%;border:1.5px solid #17171a}
 .c[aria-pressed=true]{background:none;box-shadow:inset 0 0 0 2px #ff8a1f}
+@media(max-width:480px){button{padding:0 8px}.c{padding:0;width:28px}.o,.bar{gap:0}}
 [hidden]{display:none}</style><canvas aria-hidden="true"></canvas>
 <div class="bar" role="group" aria-label="Thú cưng Mochi"><span class="o">${PETS.map((p,i)=>`<button data-k="${i}">${p.name}</button>`).join('')}</span><span class="o">${[0,1,2].map(i=>`<button class="c" data-c="${i}"><i></i></button>`).join('')}</span><button class="t"></button></div>`;
 document.body.append(host);
